@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW27 - Slider</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <div id="slider" class="slider">
+        <div id="slider__controls" class="slider__controls">
+            <button id="slider__controls-state" class="slider__controls-state"><i
+                    class="fa-solid fa-circle-pause"></i></button>
+            <div id="slider__controls-arrows" class="slider__controls-arrows">
+                <button id="slider__controls-previous" class="slider__controls-previous"><i
+                    class="fa-solid fa-left-long"></i>
+                </button>
+                <div id="slider__controls-points" class="slider__controls-points"></div>
+                <button id="slider__controls-next" class="slider__controls-next"><i
+                        class="fa-solid fa-right-long"></i></button>
+            </div>
+        </div>
+        <div id="slider__list" class="slider__list">
+            <div class="slider__list-item">1</div>
+            <div class="slider__list-item">2</div>
+            <div class="slider__list-item">3</div>
+            <div class="slider__list-item">4</div>
+            <div class="slider__list-item">5</div>
+        </div>
+    </div>
+
+
+    <script src="./main.js"></script>
+    <script>
+        slider.init(
+            { container: '.slider', items: '.slider__list-item' },
+            { duration: 2000 },
+        )
+    </script>
+</body>
+
+</html>
